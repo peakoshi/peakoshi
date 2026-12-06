@@ -4,36 +4,40 @@
   <img alt="victor / peakoshi" src="assets/header-light.png" width="100%">
 </picture>
 
-<pre>
-Victor M. Iglesias. Building software and verification harnesses with AI
-coding agents, systems crates in Rust, and tools people actually use.
+**Victor M. Iglesias** · [peakoshi.com](https://peakoshi.com) · [X](https://x.com/peakoshi) · [LinkedIn](https://www.linkedin.com/in/victoriglesiascs/)
 
-<b>rust crates</b>  (<a href="https://crates.io/users/peakoshi">crates.io/users/peakoshi</a>)
-  <a href="https://github.com/peakoshi/ldr-flip">ldr-flip</a>               perceptual LDR FLIP image comparison in pure Rust
-  <a href="https://github.com/peakoshi/mapsample">mapsample</a>              Windows x64 stack sampler, stall recorder, /MAP tool
-  <a href="https://github.com/peakoshi/fracture-graph">fracture-graph</a>         deterministic support graphs, bonded fracture, rollback
-  <a href="https://github.com/peakoshi/link-rehearsal">link-rehearsal</a>         seeded multi-peer datagram fault sim on a virtual clock
-  <a href="https://github.com/peakoshi/shader-abi-diff">shader-abi-diff</a>        diff SPIR-V resource layouts and spec constants in CI
-  <a href="https://github.com/peakoshi/shortroom">shortroom</a>              short-code P2P QUIC rooms over iroh with star routing
-  <a href="https://github.com/peakoshi/atrac9">atrac9</a>                 safe, allocation-free ATRAC9 audio decoder in pure Rust
-  <a href="https://github.com/peakoshi/amd-pm4">amd-pm4</a>                AMD gfx7 PM4 command-stream framing, builder, state
+I build software and automated verification harnesses with AI coding agents, design online courses and learning tools at FIU Online, and publish reusable building blocks in Rust (a fast, memory-safe systems language).
 
-<b>tools &amp; apps</b>
-  <a href="https://github.com/peakoshi/civil3d-ai-starter">civil3d-ai-starter</a>     describe a Civil 3D command, an agent builds it
-  <a href="https://www.gamedeck.gg">gamedeck.gg</a>            game library tracker with Steam/CSV import and decks
-  <a href="https://coursekit.tools">coursekit.tools</a>        browser-local Canvas course review against QM rules
+### Live apps & tools
 
-<b>upstream</b>
-  <a href="https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3Apeakoshi">pingdotgg/t3code</a>       12 merged fixes (web UI, Markdown, search, voice)
-  <a href="https://github.com/odysseus-dev/odysseus/pulls?q=is%3Apr+is%3Amerged+author%3Apeakoshi">odysseus-dev/odysseus</a>  2 merged fixes (email port validation, test isolation)
+- **[GameDeck](https://gamedeck.gg)** ([case study](https://peakoshi.com/work/gamedeck)): Live game library for logging what you play, importing from Steam or CSV, and sharing public lists.
+- **[CourseKit](https://coursekit.tools)** & **[CourseKit for Canvas](https://canvas.coursekit.tools)** ([case study](https://peakoshi.com/work/coursekit)): Free, browser-local Canvas course review tools mapped to all 44 Quality Matters standards with zero uploads.
+- **[Civil 3D AI Starter](https://github.com/peakoshi/civil3d-ai-starter)** ([case study](https://peakoshi.com/work/civil3d)): Describe an Autodesk Civil 3D command in plain English and an AI agent writes and hot-loads the C# without restarting.
+- **[vbench](https://peakoshi.com/vbench)**: Public benchmark where frontier AI models get one creative coding brief and one attempt, hand-scored against a published rubric.
+- **[Instructional design](https://peakoshi.com/design)**: Seven years at FIU Online, master templates, Learning Compass, and People's Choice Golden Frame Award (2026).
 
-<b>archived</b>
-  <a href="https://github.com/peakoshi/enfold">enfold</a>                 local shared memory for AI agents (SQLite + MCP)
-  <a href="https://github.com/peakoshi/enkeep">enkeep</a>                 browser Markdown editor over plain files + MCP
+### Reusable Rust building blocks
 
-<b>elsewhere</b>
-  <a href="https://victormiglesias.com">victormiglesias.com</a>    portfolio and writing
-  <a href="https://v2.studio">v2.studio</a>              lab and shipped projects
-  <a href="https://x.com/peakoshi">x.com/peakoshi</a>         build log
-  <a href="https://www.linkedin.com/in/victoriglesiascs/">linkedin</a>               background and contact
-</pre>
+Eight small, standalone libraries on [crates.io](https://crates.io/users/peakoshi) ([plain-English guide](https://peakoshi.com/crates)), extracted from my game engine and automated testing pipelines:
+
+| Library | What it does | Area |
+|---|---|---|
+| [ldr-flip](https://github.com/peakoshi/ldr-flip) | Spots subtle visual bugs between two screenshots the way a human eye notices them. | Visual testing |
+| [mapsample](https://github.com/peakoshi/mapsample) | Catches framerate hitches on Windows by pinpointing which function stalled. | Performance |
+| [fracture-graph](https://github.com/peakoshi/fracture-graph) | Breaks 3D structures apart predictably and rewinds them cleanly for multiplayer games. | Game physics |
+| [link-rehearsal](https://github.com/peakoshi/link-rehearsal) | Tests multiplayer netcode against packet loss and lag on a repeatable virtual clock. | Multiplayer QA |
+| [shader-abi-diff](https://github.com/peakoshi/shader-abi-diff) | Catches mismatched graphics shader inputs in CI before they break a build. | Graphics CI |
+| [shortroom](https://github.com/peakoshi/shortroom) | Connects players directly in peer-to-peer game rooms using short join codes. | Networking |
+| [atrac9](https://github.com/peakoshi/atrac9) | Decodes compressed game audio safely without pausing to allocate memory mid-frame. | Game audio |
+| [amd-pm4](https://github.com/peakoshi/amd-pm4) | Reads and validates low-level graphics card command streams safely in Rust. | GPU tools |
+
+### Open-source contributions
+
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3Apeakoshi)**: 15 merged fixes across web UI, Markdown parsing, search, locale formatting, and voice dictation.
+- **[odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus/pulls?q=is%3Apr+is%3Amerged+author%3Apeakoshi)**: 2 merged fixes for email port validation and test isolation.
+- Full chronological record at [peakoshi.com/upstream](https://peakoshi.com/upstream).
+
+### Earlier archived projects
+
+- **[enfold](https://github.com/peakoshi/enfold)**: Local shared memory for AI agents with conflict resolution (SQLite + MCP, archived).
+- **[enkeep](https://github.com/peakoshi/enkeep)**: Browser Markdown editor over plain files with graph view and MCP (archived).
