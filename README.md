@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
-  <img alt="peakoshi" src="assets/header-light.png" width="100%">
+  <img alt="victor / peakoshi" src="assets/header-light.png" width="100%">
 </picture>
 
 <pre>
