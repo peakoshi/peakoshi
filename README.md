@@ -13,7 +13,7 @@ I build software and automated verification harnesses with AI coding agents, des
 - **[GameDeck](https://gamedeck.gg)** ([case study](https://peakoshi.com/work/gamedeck)): Live game library for logging what you play, importing from Steam or CSV, and sharing public lists.
 - **[CourseKit](https://coursekit.tools)** & **[CourseKit for Canvas](https://canvas.coursekit.tools)** ([case study](https://peakoshi.com/work/coursekit)): Free, browser-local Canvas course review tools mapped to all 44 Quality Matters standards with zero uploads.
 - **[Civil 3D AI Starter](https://github.com/peakoshi/civil3d-ai-starter)** ([case study](https://peakoshi.com/work/civil3d)): Describe an Autodesk Civil 3D command in plain English and an AI agent writes and hot-loads the C# without restarting.
-- **[vbench](https://peakoshi.com/vbench)**: Public benchmark where frontier AI models get one creative coding brief and one attempt, hand-scored against a published rubric.
+- **[Peakoshi Bench](https://peakoshi.com/bench)**: Public benchmark where frontier AI models get one creative coding brief and one attempt, hand-scored against a published rubric.
 - **[Instructional design](https://peakoshi.com/design)**: Seven years at FIU Online, master templates, Learning Compass, and People's Choice Golden Frame Award (2026).
 
 ### Reusable Rust building blocks
@@ -33,7 +33,7 @@ Eight small, standalone libraries on [crates.io](https://crates.io/users/peakosh
 
 ### Open-source contributions
 
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3Apeakoshi)**: 15 merged fixes across web UI, Markdown parsing, search, locale formatting, and voice dictation.
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code/pulls?q=is%3Apr+is%3Amerged+author%3Apeakoshi)**: 20+ merged fixes across web UI, Markdown parsing, search, locale formatting, worktrees, and voice dictation.
 - **[odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus/pulls?q=is%3Apr+is%3Amerged+author%3Apeakoshi)**: 2 merged fixes for email port validation and test isolation.
 - Full chronological record at [peakoshi.com/upstream](https://peakoshi.com/upstream).
 
