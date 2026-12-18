@@ -19,15 +19,17 @@ I build Rust and TypeScript tools for game developers and small verification lib
 
 ### Open-source libraries
 
-11 Rust crates on [crates.io](https://crates.io/users/peakoshi) ([plain-English guide](https://peakoshi.com/crates)) and standalone TypeScript tooling:
+11 Rust crates on [crates.io](https://crates.io/users/peakoshi) ([plain-English guide](https://peakoshi.com/crates)) and 3 zero-runtime-dependency Node/TypeScript packages:
 
 | Area | Repository | What it does |
 |---|---|---|
 | Visual & replay | [fracture-graph](https://github.com/peakoshi/fracture-graph) | Breaks authored 3D support graphs deterministically and rewinds them with bit-identical BLAKE3 replay. |
 | | [ldr-flip](https://github.com/peakoshi/ldr-flip) | Pure Rust port of NVIDIA LDR FLIP for perceptual screenshot diffs and Magma error heatmaps. |
+| | [glb-parity](https://github.com/peakoshi/glb-parity) | Compares geometry, winding, and materials of two static GLB 2.0 files even when vertex order changes. |
 | | [link-rehearsal](https://github.com/peakoshi/link-rehearsal) | Replays seeded multi-peer packet loss, jitter, and reordering for caller-owned datagrams on a virtual clock. |
 | | [mapsample](https://github.com/peakoshi/mapsample) | Captures call stacks around Windows x64 framerate hitches with a rolling stall recorder and MSVC `/MAP` symbolizer. |
-| Archives & CI | [zip-splice](https://github.com/peakoshi/zip-splice) | Patches ZIP archives in Node/TypeScript while preserving untouched local records byte for byte. |
+| Archives, DB & CI | [zip-splice](https://github.com/peakoshi/zip-splice) | Patches ZIP archives in Node/TypeScript while preserving untouched local records byte for byte. |
+| | [sqlite-backup-drill](https://github.com/peakoshi/sqlite-backup-drill) | Snapshots SQLite databases with `VACUUM INTO` and rehearses restores in scratch space with SQL rules. |
 | | [shader-abi-diff](https://github.com/peakoshi/shader-abi-diff) | Flags changed SPIR-V buffer layouts, descriptor bindings, and specialization defaults in CI. |
 | | [spirv-validate](https://github.com/peakoshi/spirv-validate) | Dependency-free `no_std` validator for a defined Vulkan 1.2 / 1.3 SPIR-V subset. |
 | Audio & systems | [atrac9](https://github.com/peakoshi/atrac9) | Safe, allocation-free ATRAC9 audio decoder in pure Rust, verified against C LibAtrac9 on generated test streams. |
