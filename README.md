@@ -19,7 +19,7 @@ I build Rust and TypeScript tools for game developers. My projects check things 
 
 ### Libraries and command-line tools
 
-Find my 11 Rust crates on [crates.io](https://crates.io/users/peakoshi) or [browse them by use case](https://peakoshi.com/crates). The Node.js tools run from a checkout. You can also [download the Electron release checker](https://github.com/peakoshi/latest-yml-check/releases/latest) as an installable package.
+Find my Rust crates on [crates.io](https://crates.io/users/peakoshi) or [browse them by use case](https://peakoshi.com/crates). Each Node.js project has an install command in its README and a package on GitHub Releases.
 
 | Area | Repository | What it does |
 |---|---|---|
@@ -29,6 +29,7 @@ Find my 11 Rust crates on [crates.io](https://crates.io/users/peakoshi) or [brow
 | | [link-rehearsal](https://github.com/peakoshi/link-rehearsal) | Replays seeded multi-peer packet loss, jitter, and reordering for caller-owned datagrams on a virtual clock. |
 | | [mapsample](https://github.com/peakoshi/mapsample) | Captures call stacks around Windows x64 framerate hitches with a rolling stall recorder and MSVC `/MAP` symbolizer. |
 | Archives, DB & CI | [latest-yml-check](https://github.com/peakoshi/latest-yml-check) | Node.js · Checks Electron update feeds against GitHub release files. Catches renamed installers and verifies hashes with `--download`. |
+| | [macos-floor](https://github.com/peakoshi/macos-floor) | Finds helpers and libraries that raise a Mac app's minimum OS version. Checks each architecture on Linux, Windows or macOS. |
 | | [zip-splice](https://github.com/peakoshi/zip-splice) | Node.js · Edits ZIP files while preserving untouched local records byte for byte. |
 | | [sqlite-backup-drill](https://github.com/peakoshi/sqlite-backup-drill) | Node.js · Restores a SQLite snapshot in scratch space and checks it against your own SQL rules. |
 | | [shader-abi-diff](https://github.com/peakoshi/shader-abi-diff) | Flags changed SPIR-V buffer layouts, descriptor bindings, and specialization defaults in CI. |
@@ -41,6 +42,7 @@ Find my 11 Rust crates on [crates.io](https://crates.io/users/peakoshi) or [brow
 
 ### Selected upstream fixes
 
+- [delta #2452](https://github.com/dandavison/delta/pull/2452) restores every-N line numbers in Git blame output.
 - [bat #4254](https://github.com/sharkdp/bat/pull/4254) removes a stray bottom border when an empty file is printed with `--show-all`.
 - [zlib-rs #648](https://github.com/trifectatechfoundation/zlib-rs/pull/648) makes `inflateMark` report the end of a block correctly after fast decompression.
 - [Rust MCP SDK #1594](https://github.com/modelcontextprotocol/rust-sdk/pull/1594) stops prompting for input after the last allowed retry.
