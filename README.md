@@ -12,7 +12,6 @@ I build Rust and TypeScript tools for game developers. My projects check things 
 
 ### Products and starter kits
 
-- **[Peak Bench](https://peakoshi.com/bench)** is a public benchmark where frontier models get one creative coding brief and one attempt under a strict byte cap, scored by hand.
 - **[GameDeck](https://gamedeck.gg)** is a game library for logging what you play, importing from Steam or CSV ([CSV checker](https://gamedeck.gg/check-csv)), and sharing public lists.
 - **[CourseKit](https://coursekit.tools)** checks Canvas courses in your browser without uploading files.
 - **[Civil 3D AI Starter](https://github.com/peakoshi/civil3d-ai-starter)** lets you build and reload C# commands inside Autodesk Civil 3D (2024 to 2027) after a one-time setup, without restarting.
